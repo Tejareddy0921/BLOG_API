@@ -1,0 +1,297 @@
+.login-page {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 32px 20px;
+  background:
+    linear-gradient(135deg, rgba(36, 82, 117, 0.08), transparent 36%),
+    linear-gradient(315deg, rgba(197, 88, 89, 0.08), transparent 42%),
+    var(--bg);
+  box-sizing: border-box;
+}
+
+.login-panel {
+  width: min(920px, 100%);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 380px;
+  gap: 40px;
+  align-items: center;
+  text-align: left;
+}
+
+.login-copy {
+  max-width: 440px;
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.login-copy h1 {
+  margin: 0 0 16px;
+}
+
+.login-copy p:not(.eyebrow) {
+  max-width: 34rem;
+}
+
+.login-form {
+  display: grid;
+  gap: 12px;
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--panel-bg);
+  box-shadow: var(--shadow);
+}
+
+.login-form label {
+  color: var(--text-h);
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.login-form input {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 14px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text-h);
+  background: var(--input-bg);
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.login-form input:focus {
+  border-color: var(--accent);
+  outline: 3px solid var(--accent-bg);
+}
+
+.login-form button {
+  min-height: 46px;
+  margin-top: 8px;
+  border: 0;
+  border-radius: 6px;
+  color: white;
+  background: var(--button-bg);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.login-form button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.blog-page {
+  min-height: 100svh;
+  padding: 32px;
+  text-align: left;
+  background: var(--bg);
+  box-sizing: border-box;
+}
+
+.blog-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.blog-header h1 {
+  margin: 0;
+}
+
+.blog-shell {
+  display: grid;
+  grid-template-columns: 360px minmax(0, 1fr);
+  gap: 28px;
+  padding-top: 28px;
+}
+
+.blog-form,
+.blog-list {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--panel-bg);
+  box-shadow: var(--shadow);
+}
+
+.blog-form {
+  align-self: start;
+  display: grid;
+  gap: 12px;
+  padding: 24px;
+}
+
+.blog-form h2,
+.blog-list h2 {
+  margin-bottom: 8px;
+}
+
+.blog-form label {
+  color: var(--text-h);
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.blog-form input,
+.blog-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text-h);
+  background: var(--input-bg);
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.blog-form textarea {
+  min-height: 132px;
+  resize: vertical;
+}
+
+.blog-form input:focus,
+.blog-form textarea:focus {
+  border-color: var(--accent);
+  outline: 3px solid var(--accent-bg);
+}
+
+.form-actions,
+.card-actions,
+.list-header {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.form-actions {
+  margin-top: 8px;
+}
+
+.list-header {
+  justify-content: space-between;
+  padding: 22px 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.blog-form button,
+.blog-card button,
+.secondary-button {
+  min-height: 40px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 6px;
+  color: white;
+  background: var(--button-bg);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.blog-form button:disabled,
+.secondary-button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.secondary-button {
+  color: var(--text-h);
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+}
+
+.danger-button {
+  background: #9a2f2f;
+}
+
+.blog-grid {
+  display: grid;
+  gap: 16px;
+  padding: 24px;
+}
+
+.blog-card {
+  display: grid;
+  gap: 10px;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card-bg);
+}
+
+.blog-card-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--accent);
+  font-size: 14px;
+}
+
+.blog-card h3 {
+  margin: 0;
+  color: var(--text-h);
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.blog-name {
+  color: var(--text-h);
+  font-weight: 700;
+}
+
+.empty-state {
+  padding: 24px;
+}
+
+.form-status {
+  padding: 12px 14px;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.form-status.success {
+  color: var(--success-text);
+  background: var(--success-bg);
+}
+
+.form-status.error {
+  color: var(--error-text);
+  background: var(--error-bg);
+}
+
+@media (max-width: 760px) {
+  .login-panel {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .login-form {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 900px) {
+  .blog-page {
+    padding: 24px 18px;
+  }
+
+  .blog-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .blog-shell {
+    grid-template-columns: 1fr;
+  }
+}
