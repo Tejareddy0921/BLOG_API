@@ -11,9 +11,9 @@ A full stack blog application with a Python REST API backend and a JavaScript fr
 
 ## Tech Stack
 
-- **Backend:** Python, <<FRAMEWORK: FastAPI / Django / Flask>>
-- **Frontend:** JavaScript, HTML, CSS <<add React if you used it>>
-- **Database:** <<DATABASE: SQLite / MySQL / PostgreSQL / MongoDB>>
+- **Backend:** Python, <<FRAMEWORK: FastAPI
+- **Frontend:** React.js, JavaScript, HTML, CSS
+- **Database:**  MongoDB
 
 ## Project Structure
 
